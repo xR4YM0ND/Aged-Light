@@ -1,0 +1,44 @@
+{
+  "vinery:winemaker": {
+    "1": [
+      { "type": "buy", "item": "vinery:red_grape", "price": 1, "count": 18, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "vinery:white_grape", "price": 1, "count": 18, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "vinery:red_grape_seeds", "price": 1, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 }
+    ],
+    "2": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "minecraft:apple", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "vinery:cherry", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:white_grape_seeds", "price": 1, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:wine_bottle", "price": 1, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "vinery:savanna_grapes_red", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "vinery:jungle_grapes_white", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:savanna_grape_seeds_red", "price": 2, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:jungle_grape_seeds_white", "price": 2, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
+      ]
+    },
+    "4": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "vinery:taiga_grapes_red", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:taiga_grape_seeds_red", "price": 3, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:apple_cider", "price": 5, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:red_wine", "price": 6, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "sell", "item": "vinery:mead", "price": 7, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:cherry_wine", "price": 8, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "vinery:winemaker_apron", "price": 18, "count": 1, "maxUses": 1, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 }
+      ]
+    }
+  }
+}

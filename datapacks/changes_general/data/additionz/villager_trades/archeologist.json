@@ -1,0 +1,41 @@
+{
+  "betterarcheology:archeologist": {
+    "1": [
+      { "type": "buy", "item": "minecraft:bone", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:clay_ball", "price": 1, "count": 16, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "minecraft:brush", "price": 5, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 1, "playerExperience": 1 }
+    ],
+    "2": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "betterarcheology:artifact_shards", "price": 1, "count": 2, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "betterarcheology:fossiliferous_dirt", "price": 1, "count": 8, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:decorated_pot", "price": 3, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "minecraft:angler_pottery_sherd", "price": 2, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "minecraft:miner_pottery_sherd", "price": 2, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "betterarcheology:iron_brush", "price": 20, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 5, "playerExperience": 1 }
+      ]
+    },
+    "4": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "betterarcheology:chicken_fossil", "price": 6, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "buy", "item": "betterarcheology:sheep_fossil", "price": 6, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "betterarcheology:bomb", "price": 6, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "betterarcheology:creeper_fossil", "price": 8, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "betterarcheology:unidentified_artifact", "price": 40, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "betterarcheology:growth_totem", "price": 44, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 0, "playerExperience": 1 }
+      ]
+    }
+  }
+}
