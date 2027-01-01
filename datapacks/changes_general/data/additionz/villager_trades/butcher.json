@@ -1,0 +1,47 @@
+{
+  "minecraft:butcher": {
+    "1": [
+      { "type": "buy", "item": "minecraft:chicken", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:beef", "price": 1, "count": 10, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:porkchop", "price": 1, "count": 10, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "meadow:alpine_salt", "price": 1, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 }
+    ],
+    "2": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "minecraft:mutton", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "minecraft:rabbit", "price": 1, "count": 6, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "wildernature:turkey_meat", "price": 1, "count": 8, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:cooked_bacon", "price": 2, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "wildernature:venison", "price": 1, "count": 8, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "wildernature:bison_meat", "price": 1, "count": 6, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "adventurez:warthog_meat", "price": 1, "count": 6, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "brewery:sausage", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "brewery:half_chicken", "price": 3, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
+      ]
+    },
+    "4": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "untamed:raw_bear", "price": 1, "count": 4, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "buy", "item": "adventurez:mammoth_meat", "price": 1, "count": 4, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:iron_cleaver", "price": 16, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "brewery:pork_knuckle", "price": 4, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "untamed:raw_rhino", "price": 1, "count": 3, "maxUses": 6, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "candlelight:pork_ribs", "price": 5, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "candlelight:beef_wellington", "price": 7, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "candlelight:fillet_steak", "price": 6, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 }
+      ]
+    }
+  }
+}

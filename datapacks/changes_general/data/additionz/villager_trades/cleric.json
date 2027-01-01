@@ -1,0 +1,45 @@
+{
+  "minecraft:cleric": {
+    "1": [
+      { "type": "buy", "item": "minecraft:rotten_flesh", "price": 1, "count": 24, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:spider_eye", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "minecraft:potion", "price": 1, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:purified_water"}} }
+    ],
+    "2": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "minecraft:gold_ingot", "price": 1, "count": 3, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "minecraft:gunpowder", "price": 1, "count": 10, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:glass_bottle", "price": 1, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 },
+        { "type": "sell", "item": "herbalbrews:lavender_tea", "price": 2, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "minecraft:glowstone_dust", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "minecraft:slime_ball", "price": 1, "count": 8, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:potion", "price": 7, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:healing"}} },
+        { "type": "sell", "item": "minecraft:potion", "price": 9, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:fire_resistance"}} }
+      ]
+    },
+    "4": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "minecraft:nether_wart", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "buy", "item": "minecraft:magma_cream", "price": 1, "count": 5, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:redstone", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:lapis_lazuli", "price": 3, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:potion", "price": 11, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:regeneration"}} }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "minecraft:blaze_rod", "price": 1, "count": 3, "maxUses": 6, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:ender_pearl", "price": 10, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:potion", "price": 16, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:strong_healing"}} }
+      ]
+    }
+  }
+}

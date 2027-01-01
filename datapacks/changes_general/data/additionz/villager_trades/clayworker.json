@@ -1,0 +1,43 @@
+{
+  "lilis_pottery:clayworker": {
+    "1": [
+      { "type": "buy", "item": "minecraft:clay_ball", "price": 1, "count": 16, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "lilis_pottery:red_clay_ball", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "lilis_pottery:vase", "price": 1, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 }
+    ],
+    "2": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "lilis_pottery:white_clay_ball", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "lilis_pottery:yellow_clay_ball", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:red_brick", "price": 1, "count": 5, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:white_brick", "price": 1, "count": 5, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "lilis_pottery:blue_clay_ball", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "lilis_pottery:black_clay_ball", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:blue_brick", "price": 1, "count": 5, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:garden_pot", "price": 2, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
+      ]
+    },
+    "4": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "minecraft:gold_ingot", "price": 1, "count": 3, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:urn", "price": 3, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:amphore", "price": 4, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "sell", "item": "lilis_pottery:lilis_statue", "price": 20, "count": 1, "maxUses": 1, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:white_amphore", "price": 5, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "lilis_pottery:black_urn", "price": 4, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 }
+      ]
+    }
+  }
+}

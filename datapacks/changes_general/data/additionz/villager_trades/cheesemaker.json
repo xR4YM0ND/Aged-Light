@@ -1,0 +1,43 @@
+{
+  "meadow:cheesemaker": {
+    "1": [
+      { "type": "buy", "item": "meadow:alpine_salt", "price": 1, "count": 32, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:milk_bucket", "price": 1, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "meadow:cheese_roll", "price": 2, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 }
+    ],
+    "2": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "minecraft:wheat", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "meadow:wooden_milk_bucket", "price": 1, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:rennet", "price": 1, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:cheese_slice", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "meadow:wooden_goat_milk_bucket", "price": 1, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "meadow:wooden_sheep_milk_bucket", "price": 1, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:goat_cheese_slice", "price": 3, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:sheep_cheese_slice", "price": 3, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
+      ]
+    },
+    "4": {
+      "count": 2,
+      "trades": [
+        { "type": "buy", "item": "meadow:wooden_buffalo_milk_bucket", "price": 2, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:cheese_sandwich", "price": 4, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:cheese_form", "price": 18, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 7, "playerExperience": 1 }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "sell", "item": "meadow:cheesecake", "price": 8, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:buffalo_cheese_wheel", "price": 12, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "meadow:cheese_wheel", "price": 10, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 }
+      ]
+    }
+  }
+}

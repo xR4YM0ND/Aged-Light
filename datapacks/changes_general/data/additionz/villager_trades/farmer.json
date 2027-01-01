@@ -1,0 +1,52 @@
+{
+  "minecraft:farmer": {
+    "1": [
+      { "type": "buy", "item": "minecraft:potato", "price": 1, "count": 24, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:wheat", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:beetroot", "price": 1, "count": 16, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:sweet_berries", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
+      { "type": "sell", "item": "farm_and_charm:oat_seeds", "price": 1, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 }
+    ],
+    "2": {
+      "count": 4,
+      "trades": [
+        { "type": "buy", "item": "minecraft:carrot", "price": 1, "count": 22, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "farm_and_charm:oat", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "farm_and_charm:barley", "price": 1, "count": 20, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "buy", "item": "farm_and_charm:onion", "price": 1, "count": 18, "maxUses": 6, "priceMultiplier": 0.05, "experience": 4, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:barley_seeds", "price": 1, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:farmers_bread", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 3, "playerExperience": 1 }
+      ]
+    },
+    "3": {
+      "count": 4,
+      "trades": [
+        { "type": "buy", "item": "farm_and_charm:corn", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "farm_and_charm:tomato", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "buy", "item": "minecraft:pumpkin", "price": 1, "count": 6, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:kernels", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:tomato_seeds", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:fertilizer", "price": 3, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
+      ]
+    },
+    "4": {
+      "count": 3,
+      "trades": [
+        { "type": "buy", "item": "farm_and_charm:strawberry", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "buy", "item": "farm_and_charm:lettuce", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 8, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:strawberry_seeds", "price": 3, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:lettuce_seeds", "price": 3, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1 },
+        { "type": "sell", "item": "farmz:copper_watering_can", "price": 12, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 7, "playerExperience": 1 }
+      ]
+    },
+    "5": {
+      "count": 2,
+      "trades": [
+        { "type": "sell", "item": "farmz:iron_watering_can", "price": 24, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "minecraft:golden_carrot", "price": 5, "count": 2, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:farmers_breakfast", "price": 5, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:compost", "price": 4, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 }
+      ]
+    }
+  }
+}
