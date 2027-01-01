@@ -3,7 +3,8 @@
     "1": [
       { "type": "buy", "item": "minecraft:rotten_flesh", "price": 1, "count": 24, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
       { "type": "buy", "item": "minecraft:spider_eye", "price": 1, "count": 12, "maxUses": 6, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 },
-      { "type": "sell", "item": "minecraft:potion", "price": 1, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:purified_water"}} }
+      { "type": "sell", "item": "minecraft:potion", "price": 1, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:purified_water"}} },
+      { "type": "sell", "item": "revive:revival_star", "price": 28, "count": 1, "maxUses": 2, "priceMultiplier": 0.05, "experience": 1, "playerExperience": 1 }
     ],
     "2": {
       "count": 3,
@@ -33,13 +34,11 @@
         { "type": "sell", "item": "minecraft:potion", "price": 11, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 7, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:regeneration"}} }
       ]
     },
-    "5": {
-      "count": 2,
-      "trades": [
-        { "type": "buy", "item": "minecraft:blaze_rod", "price": 1, "count": 3, "maxUses": 6, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
-        { "type": "sell", "item": "minecraft:ender_pearl", "price": 10, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
-        { "type": "sell", "item": "minecraft:potion", "price": 16, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:strong_healing"}} }
-      ]
-    }
+    "5": [
+      { "type": "sell", "item": "endrem:evil_eye", "price": 36, "count": 1, "maxUses": 1, "priceMultiplier": 0.2, "experience": 0, "playerExperience": 1 },
+      { "type": "buy", "item": "minecraft:blaze_rod", "price": 1, "count": 3, "maxUses": 6, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+      { "type": "sell", "item": "minecraft:ender_pearl", "price": 10, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1 },
+      { "type": "sell", "item": "minecraft:potion", "price": 16, "count": 1, "maxUses": 4, "priceMultiplier": 0.05, "experience": 0, "playerExperience": 1, "components": {"minecraft:potion_contents": {"potion": "minecraft:strong_healing"}} }
+    ]
   }
 }

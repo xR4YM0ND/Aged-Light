@@ -19,14 +19,15 @@
       ]
     },
     "3": {
-      "count": 4,
+      "count": 5,
       "trades": [
         { "type": "buy", "item": "farm_and_charm:corn", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
         { "type": "buy", "item": "farm_and_charm:tomato", "price": 1, "count": 14, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
         { "type": "buy", "item": "minecraft:pumpkin", "price": 1, "count": 6, "maxUses": 6, "priceMultiplier": 0.05, "experience": 6, "playerExperience": 1 },
         { "type": "sell", "item": "farm_and_charm:kernels", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
         { "type": "sell", "item": "farm_and_charm:tomato_seeds", "price": 2, "count": 3, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
-        { "type": "sell", "item": "farm_and_charm:fertilizer", "price": 3, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
+        { "type": "sell", "item": "farm_and_charm:fertilizer", "price": 3, "count": 4, "maxUses": 4, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 },
+        { "type": "sell", "item": "farm_and_charm:dungarees", "price": 8, "count": 1, "maxUses": 1, "priceMultiplier": 0.05, "experience": 5, "playerExperience": 1 }
       ]
     },
     "4": {

@@ -95,6 +95,7 @@
 	"remove_vanilla_villager_trades": true,
 	// Vanilla = 5 trades
 	"wandering_trader_trade_count": 5,
+	"remove_vanilla_wandering_trader_trades": true,
 	// Hero Of The Villager Discount 0.2 = 20%
 	"baseVillagerOfTheHeroDiscount": 0.2,
 	"extraVillagerOfTheHeroDiscount": 0.05,
